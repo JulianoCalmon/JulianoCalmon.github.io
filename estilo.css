@@ -123,6 +123,19 @@ li {
     color: var(--cor-cartao);
 }
 
+.chamada-final h2 {
+  color: var(--cor-principal);
+}
+
+.servico h3,
+.beneficio h3 {
+  margin-top: 0;
+}
+
+.passos ol {
+  max-width: 600px;
+}
+
 @media (min-width: 700px) {
     body {
         max-width: 900px;
@@ -150,7 +163,7 @@ li {
     flex-wrap: wrap;
 }
 
-.servico {
+.servico, .beneficio {
     flex: 1 1 220px;
     background-color: var(--cor-cartao);
     padding: 15px;
@@ -165,4 +178,36 @@ h3 {
 
 .servico h3 {
     margin-top: 0;
+}
+
+.hero {
+    background-color: var(--cor-destaque);
+    padding: 40px 20px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.cartoes {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+video {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    max-height: 80vh;
+}
+
+.chamada-final {
+    background-color: var(--cor-destaque);
+    padding: 40px 20px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.passos ol {
+    max-width: 900px;
+    margin: 0 auto;
 }
