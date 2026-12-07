@@ -176,10 +176,6 @@ h3 {
     font-family: var(--fonte-titulo);
 }
 
-.servico h3 {
-    margin-top: 0;
-}
-
 .hero {
     background-color: var(--cor-destaque);
     padding: 40px 20px;
