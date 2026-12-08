@@ -136,6 +136,10 @@ li {
   max-width: 600px;
 }
 
+.galeria .cartao {
+    flex: 1 1 220px;
+}
+
 @media (min-width: 700px) {
     body {
         max-width: 900px;
