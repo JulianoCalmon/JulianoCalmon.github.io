@@ -136,7 +136,7 @@ li {
   max-width: 600px;
 }
 
-.galeria .cartao {
+.galeria, .cartao {
     flex: 1 1 220px;
 }
 
